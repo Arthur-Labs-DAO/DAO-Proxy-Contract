@@ -1,0 +1,23 @@
+{
+  "name": "dao-proxy",
+  "version": "1.0.0",
+  "description": "Comprehensive security testing for your DAO Registry contract",
+  "main": "test.js",
+  "scripts": {
+    "test": "node test.js",
+    "install-deps": "npm install ethers dotenv"
+  },
+  "dependencies": {
+    "ethers": "^6.8.0",
+    "dotenv": "^16.3.1"
+  },
+  "keywords": [
+    "ethereum",
+    "security",
+    "testing",
+    "smart-contracts",
+    "dao"
+  ],
+  "author": "Security Tester",
+  "license": "MIT"
+}
